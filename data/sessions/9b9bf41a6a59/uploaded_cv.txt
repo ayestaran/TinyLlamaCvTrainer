@@ -1,0 +1,74 @@
+Franz Ayestaran - AI-Augmented Software Engineer
+franz@ayestaran.dev
+https://franz.ayestaran.dev  
+https://linkedin.com/in/ayestaran  
+Tel: 07940901877
+
+SUMMARY
+AI-Augmented Software Engineer with a 30-year engineering trajectory, specialising in LLM training systems, interpretability tooling for text and tokenized scientific sequence models, agent orchestration, and closed-loop AI ecosystems. I design and build full-stack AI platforms from dataset ingestion to GPU-accelerated training, from 3D interpretability to cloud inference, with a focus on reproducibility, transparency, and developer-centric tooling.
+
+My work spans Apple Silicon (MLX), NVIDIA CUDA, and bespoke Linux GPU servers. I build systems that make advanced AI usable, inspectable, and deployable — infrastructure that accelerates teams, not just models.
+
+“The LLM Training Dashboard is a tool I built to make modern artificial intelligence easier to understand, experiment with, and improve.”
+
+CORE AI COMPETENCIES
+LLM training and fine-tuning including LoRA, QLoRA, full fine-tuning, GGUF export, tokenizer pipelines, dataset validation.
+GPU compute using MLX on Apple Silicon, CUDA on NVIDIA, RTX 5060 Ti on Vast.ai, VRAM-aware training optimisation.
+AI infrastructure including Ollama cloud inference, Caddy routing, Cloudflare tunnels, Terraform, containerised GPU workloads.
+Interpretability and visualisation including Embedding Galaxy, Brain Atlas, tensor heatmaps, attention flow, neuron concept discovery.
+Agent systems including real-time task orchestration, skill routing, multi-agent pipelines, introspection dashboards.
+Full-stack engineering using Python, PyTorch, FastAPI, Flask, Node.js, Next.js, SQLite, Redis, Docker, Nginx.
+Mobile AI integration for iOS, Android, Wear OS, WatchOS using Objective-C, Swift, Kotlin.
+
+FLAGSHIP AI PROJECTS
+
+LLM Training Dashboard — Full AI Training and Interpretability Platform
+Creator and Architect, 2026–Present
+A complete end-to-end LLM training environment supporting MLX and CUDA backends. Built a full training pipeline from dataset ingestion to preprocessing, tokenisation, fine-tuning, and GGUF export. Designed a 12-layer interpretability stack including Embedding Galaxy, Brain Atlas, attention flow, neuron concept discovery, Time Drift, Gradients, and Mechanistic Circuits. Implemented real-time telemetry for CPU, GPU, RAM, VRAM, I/O, network, and training metrics. Added Hugging Face sync, LoRA import, auto-quantisation, and reproducible training profiles. Created 3D interactive visualisations enabling non-experts to understand model internals. Runs on Apple Silicon M1 Max and NVIDIA RTX 5060 Ti GPU server.
+
+Machine and Deep Learning Console — Multi-Phase ML/DL Training Environment
+Creator, 2026–Present
+A unified platform for classical ML, deep learning, and transformer-based training. Automatic dataset detection for CSV, JSON, TXT, and vision folders. Supports MicroLLaMA, MiniLLaMA, ViT, CNNs, MLPs, SVMs, Decision Trees. Provides real-time GPU and CPU telemetry, loss curves, accuracy, throughput. Includes ONNX export, GGUF conversion, and inference runners.
+
+ClawForgeAI — Real-Time Agent Orchestration Dashboard
+Creator, 2026–Present
+A server-hosted multi-agent runtime with live task orchestration and queueing, agent and model routing transparency, skill introspection with latency and error metrics, persistent task history for reproducibility, and an extensible plugin and skill framework.
+
+Ollama Cloud Inference Layer — Secure, Reproducible AI Infrastructure
+Architect, 2026–Present
+Built a production-grade inference layer using Linode and Vast.ai GPU nodes, Caddy routing, Cloudflare tunnels, GGUF model hosting, cross-platform Apple Silicon and CUDA compatibility, and low-latency distributed inference.
+
+AI Village — 2D Game Engine with AI-Driven NPCs
+Co-Creator, 2025–Present
+A core component of the closed AI ecosystem providing real-time behavioural evaluation for models trained in the LLM Training Dashboard.
+Key capabilities include LLM-driven NPCs with reasoning, memory, emotional state modelling, and context-aware behaviour; closed-loop pipeline integrating the LLM Training Dashboard, GGUF export, Ollama Cloud Inference, and in-world evaluation; interactive simulation for testing alignment, emergent behaviour, and human-AI interaction; secure and reproducible hosting on Debian 12 with no external API dependencies; research-grade testing for LoRA adapters, model updates, and interpretability findings.
+
+TokenCalc — Dataset Token Estimator for LLM Training
+Creator, 2026–Present
+Uploads text, JSON, and JSONL, estimates token volume, multiplies across epochs, and compares against OpenAI and Anthropic pricing.
+
+AI-AUGMENTED ENGINEERING PHILOSOPHY
+“I integrate advanced AI tools directly into my software engineering workflow — not to replace engineering judgment, but to amplify it.”
+This positions me as an engineer who builds AI-accelerated engineering systems, not just AI-powered features.
+
+Published iOS Applications (Apple App Store)
+Independent developer at Zonk Technology, active since 2009.
+Built, shipped, and independently maintained six iOS applications:
+iTracker (2013), iWebSearch (2013), iWeatherMap (2014), iColourPicker (2014), iPicSolve (2014), iTime Table (2019).
+
+SELECTED TECHNICAL SKILLS
+AI/ML: PyTorch, Transformers, MLX, CUDA, GGUF, LoRA, QLoRA, ONNX, PCA, RAG, MCP
+Backend: Python, FastAPI, Flask, Node.js, PHP, C#, SQL Server, MySQL, SQLite
+DevOps: Docker, Terraform, Nginx, Caddy, Cloudflare, Linode, Vast.ai
+Frontend: Next.js, React, Tailwind, HTML, CSS, JavaScript
+Mobile: Swift, Objective-C, Kotlin, Android Studio, Xcode
+Legacy expertise: Pascal, Delphi, VB6, MS-DOS systems, embedded electronics
+
+EARLY CAREER
+Experience in systems programming, embedded development, and low-level engineering including PIC microcontrollers, DOS utilities, and Windows CE enterprise tools.
+Examples include GPS Telemetry Recorder (VB6, SQL Server, NMEA parsing), PDA Digital Jobsheet (Windows CE, Embedded VB), Tooldisk/Burn-In/DOSIMAGE (Turbo Pascal, 8086 Assembly), BBC Micro Spritewise (1985, BASIC).
+This history signals longevity, adaptability, and deep technical roots.
+
+EDUCATION
+MSc Artificial Intelligence (In Progress), University of Hertfordshire, 2026–2028.
+I learn theory by turning it into interactive, real-world systems. For every unit, I build a dedicated web app that visualises underlying concepts including probabilistic inference, logic reasoning, Prolog execution, set theory, and lightweight LLMs. These tools help me and others understand complex ideas through live data, step-by-step exploration, and reproducible experiments. I am passionate about making AI theory intuitive, practical, and accessible.

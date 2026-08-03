@@ -1,0 +1,18 @@
+{
+  "cv_path": "data/sessions/9b9bf41a6a59/uploaded_cv.txt",
+  "cv_original_name": "sample_cv.txt",
+  "cv_saved_at": "2026-08-02T14:19:35.571770Z",
+  "updated_at": "2026-08-02T14:20:48.139210Z",
+  "adapter_dir": "outputs/tinyllama-cv-lora",
+  "last_training": {
+    "epochs": 4,
+    "learning_rate": "2e-4",
+    "status": "success",
+    "finished_at": "2026-08-02T14:20:05.964219Z"
+  },
+  "retrieval": {
+    "enabled": true,
+    "source": "session_saved",
+    "top_k": 3
+  }
+}
