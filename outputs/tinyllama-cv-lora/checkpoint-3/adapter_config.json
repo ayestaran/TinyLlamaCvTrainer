@@ -32,11 +32,11 @@
   "revision": null,
   "target_modules": [
     "v_proj",
-    "gate_proj",
+    "up_proj",
     "q_proj",
     "down_proj",
-    "up_proj",
     "k_proj",
+    "gate_proj",
     "o_proj"
   ],
   "target_parameters": null,

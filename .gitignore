@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Streamlit session uploads (keep folder, ignore contents)
+data/sessions/*
+!data/sessions/.gitkeep
+
+# Training artifacts
+outputs/*
+!outputs/.gitkeep
