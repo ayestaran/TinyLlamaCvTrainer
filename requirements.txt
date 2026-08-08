@@ -1,4 +1,5 @@
 torch>=2.3.0
+torchvision>=0.18.0
 transformers>=4.44.0
 datasets>=2.20.0
 peft>=0.12.0
