@@ -312,7 +312,7 @@ def main() -> None:
 
     st.title("TinyLlama CV Trainer + Work History Q&A")
     st.markdown(
-        "Architecture & Development by [Franz Ayestaran](https://franz.ayestaran.dev/) / Enhanced Pair Programming with OpenAI GPT. Available to download from [GitHub](https://github.com/ayestaran/TinyLlamaCvTrainer)",
+        "Architecture & Development by [Franz Ayestaran](https://franz.ayestaran.dev/) / Enhanced Pair Programming with OpenAI GPT, available to download from [GitHub](https://github.com/ayestaran/TinyLlamaCvTrainer)",
         unsafe_allow_html=False,
     )
     st.caption(device_summary())
