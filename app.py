@@ -311,6 +311,10 @@ def main() -> None:
     metadata = load_session_metadata(session_id)
 
     st.title("TinyLlama CV Trainer + Work History Q&A")
+    st.markdown(
+        "Architecture & Development by [Franz Ayestaran](https://franz.ayestaran.dev/) / Enhanced Pair Programming with OpenAI GPT. Available to download from [GitHub](https://github.com/ayestaran/TinyLlamaCvTrainer)",
+        unsafe_allow_html=False,
+    )
     st.caption(device_summary())
     st.caption(f"Session ID: {session_id}")
 

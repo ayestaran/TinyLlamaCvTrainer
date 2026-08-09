@@ -1,6 +1,6 @@
 # TinyLlama CV Trainer
 
-Author: [Franz Ayestaran](https://franz.ayestaran.dev)
+## Architecture & Development by [Franz Ayestaran](https://franz.ayestaran.dev/) / Enhanced Pair Programming with OpenAI GPT. Available to download from [GitHub](https://github.com/ayestaran/TinyLlamaCvTrainer)
 
 This project fine-tunes `TinyLlama/TinyLlama-1.1B-Chat-v1.0` on a user-submitted CV, then runs a chat loop for questions about work history.
 
